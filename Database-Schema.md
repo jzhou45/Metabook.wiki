@@ -26,6 +26,7 @@
 | `about_me`| text |   |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+  * indexed at `user_id`
   * `has_many posts`
   * `belongs_to user`
 
@@ -34,9 +35,16 @@
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `profile-id` | integer | not null |
+| `profile_id` | integer | not null |
 | `content` | text| not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-
+  * indexed at `profile_id`
   * `belongs_to profile`
+
+## `friends`
+
+| **column name** | **data type** | **details** |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `user_id` | integer |   |
