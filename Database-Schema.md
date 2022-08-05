@@ -15,6 +15,7 @@
 | `updated_at` | datetime | not null |
   * index on `username, unique: true`
   * index on `session_token, unique: true`
+  * `has_one profile`
 
 ## `profiles`
 
@@ -23,3 +24,13 @@
 | `user_id` | integer | not null, unique|
 | `about_me`| text |   |
   * `has_many posts`
+  * `belongs_to user`
+
+## `posts`
+
+| **column name** | **data type** | **details** |
+|---|---|---|
+| `profile-id` | integer | not null |
+| `content` | text| not null |
+
+  * `belongs_to profile`
