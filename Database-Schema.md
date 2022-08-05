@@ -16,6 +16,7 @@
   * index on `username, unique: true`
   * index on `session_token, unique: true`
   * `has_one profile`
+  * `has_many friends`
 
 ## `profiles`
 
@@ -47,4 +48,10 @@
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `user_id` | integer |   |
+| `user_id` | integer | not null, unique, indexed |
+| 'friend_id` | integer | not null, unique, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+  * indexed at `user_id`
+  * indexed at `friend_id`
+  * `belongs_to user`
