@@ -15,3 +15,11 @@
 | `updated_at` | datetime | not null |
   * index on `username, unique: true`
   * index on `session_token, unique: true`
+
+## `profiles`
+
+| **column name** | **data type** | **details** |
+|---|---|---|
+| `user_id` | integer | not null, unique|
+| `about_me`| text |   |
+  * `has_many posts`
