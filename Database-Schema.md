@@ -23,6 +23,8 @@
 |---|---|---|
 | `user_id` | integer | not null, unique|
 | `about_me`| text |   |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
   * `has_many posts`
   * `belongs_to user`
 
@@ -32,5 +34,7 @@
 |---|---|---|
 | `profile-id` | integer | not null |
 | `content` | text| not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
   * `belongs_to profile`
