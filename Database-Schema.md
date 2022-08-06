@@ -17,6 +17,7 @@
   * index on `session_token, unique: true`
   * `has_one profile`
   * `has_many friends`
+  * `has_many likes`
 
 ## `profiles`
 
