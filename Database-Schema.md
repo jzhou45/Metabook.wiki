@@ -72,3 +72,17 @@
   * indexed at `post_id`
   * `belongs_to user`
   * `belongs_to post`
+
+## `comments`
+| **column name** | **data type** | **details** |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `user_id` | integer| not null, unique, indexed|
+| `post_id` | integer | not null, indexed|
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+  * indexed at `user_id`
+  * indexed at `post_id`
+  * `belongs_to user`
+  * `belongs_to post`
