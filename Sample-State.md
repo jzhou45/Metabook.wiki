@@ -46,6 +46,24 @@
         post_id: 3
       }
     }
+    comments: {
+      1: {
+        user_id: 1,
+        post_id: 3,
+        comment: "That is indeed not my post."
+      }
+    }
+  }
+  ui: {
+    loading: false,
+    modal: false
+  }
+  errors: {
+    signUpError: ["That email was already taken."],
+    logInError: ["Invalid combination of email and password."]
+  }
+  session: {
+    currentUserId: 1
   }
 }
 ```
