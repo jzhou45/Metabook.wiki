@@ -18,4 +18,5 @@
       * `Comments`
       * `CommentsForm`
     * `Friends`
-    
+  * `/search/query+string`
+    * `Users`
