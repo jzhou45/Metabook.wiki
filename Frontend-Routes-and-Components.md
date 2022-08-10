@@ -12,6 +12,7 @@
         * `CommentsForm`
   * `profile/:profileId`
     * `AboutMe`
+      * `AboutMeForm`
     * `PostsIndex`
       * `Likes`
       * `Comments`
