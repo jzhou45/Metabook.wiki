@@ -2,7 +2,8 @@
   * `POST /api/users` create a user
 
 ### `profiles`
-  * `GET /api/profile/:id` get a profile
+  * `GET /api/profiles/:id` get a profile
+  * `PATCH /api/profiles/:id` edit a profile
 
 ### `sessions`
   * `POST /api/session` log in
