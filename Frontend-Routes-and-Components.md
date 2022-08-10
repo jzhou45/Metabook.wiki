@@ -10,7 +10,7 @@
         * `Likes`
         * `Comments`
         * `CommentsForm`
-  * `profile/:profileId`
+  * `/:profileId`
     * `AboutMe`
       * `AboutMeForm`
     * `PostsIndex`
