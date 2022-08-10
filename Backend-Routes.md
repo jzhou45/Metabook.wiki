@@ -1,28 +1,28 @@
 ### `users`
-`POST /api/users` create a user
+  * `POST /api/users` create a user
 
 ### `profiles`
-`GET /api/profile/:id` get a profile
+  * `GET /api/profile/:id` get a profile
 
 ### `sessions`
-`POST /api/session` log in
-`DELETE /api/session` log out
+  * `POST /api/session` log in
+  * `DELETE /api/session` log out
 
 ### `posts`
-`GET /api/posts/` get all posts
-`POST /api/posts` create a post
-`PATCH /api/posts/:id` edit a post
-`DELETE /api/posts/:id` delete a post
+  * `GET /api/posts/` get all posts
+  * `POST /api/posts` create a post
+  * `PATCH /api/posts/:id` edit a post
+  * `DELETE /api/posts/:id` delete a post
 
 ### `friends`
-`POST /api/friends` add a friend
-`DELETE /api/friends/:id` unfriend a friend
+  * `POST /api/friends` add a friend
+  * `DELETE /api/friends/:id` unfriend a friend
 
 ### `likes`
-`POST /api/likes` add a like
-`DELETE /api/likes/:id` delete a like
+  * `POST /api/likes` add a like
+  * `DELETE /api/likes/:id` delete a like
 
 ### `comments`
-`POST /api/comments` create a comment
-`PATCH /api/comments/:id` edit a comment
-`DELETE /api/comments/:id` delete a comment
+  * `POST /api/comments` create a comment
+  * `PATCH /api/comments/:id` edit a comment
+  * `DELETE /api/comments/:id` delete a comment
