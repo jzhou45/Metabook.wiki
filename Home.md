@@ -5,5 +5,5 @@ Welcome to the Metabook wiki!
 * [MVP List](MVP-List)
 * [Schema](Database-Schema)
 * [Sample State](Sample-State)
-* Frontend routes and components
+* [Frontend Routes and Components](Frontend-Routes)
 * [Backend Routes](Backend-Routes)
