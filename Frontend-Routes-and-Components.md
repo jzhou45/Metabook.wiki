@@ -1,6 +1,6 @@
   * `/`
     If not logged in:
-    * 'Splash`
+    * `Splash`
       * `SignInForm`
       * `SignUpForm`
     If logged in:
