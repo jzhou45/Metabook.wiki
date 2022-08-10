@@ -1,5 +1,6 @@
 ### `users`
   * `POST /api/users` create a user
+  * `GET /api/users` get all users
 
 ### `sessions`
   * `POST /api/session` log in
