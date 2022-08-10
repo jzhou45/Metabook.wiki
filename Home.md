@@ -6,4 +6,4 @@ Welcome to the Metabook wiki!
 * [Schema](Database-Schema)
 * [Sample State](Sample-State)
 * Frontend routes and components
-* Backend routes
+* [Backend Routes](Backend-Routes)
