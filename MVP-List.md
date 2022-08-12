@@ -1,20 +1,24 @@
 Metabook is a clone of [Facebook](https://www.facebook.com/) and aims to reproduce the profile, wall/newsfeed, and friend functionality of Facebook.
 
-1. Hosting on Heorku (08/12/22)
+1. Hosting on Heroku (08/12/22)
 
 2. New account creation, login, and guest/demo login (08/13/22, 1 day) 
   * Users will be able to sign up, log in and log out of their own account or demo account
   * Users are required to make an account before proceeding onto the site
   * User will be shown login page if not logged in, and be redirected to temporary home page once logged in.
 
-3. Profiles and Posting (8/14/22, 2 days)
-  * Users will have a profile
-  * Users will be able to post and view onto their own walls/profiles
+3. Profiles(8/14/22, 2 days)
+  * Users will have a profile that contains their photos 
 
 4. Friending (8/17/22, 3 days)
   * Users will be able to view other users' profiles
   * Users will be able to add other users as friends
-  * Users will be able post and view friends' posts
+
+5. Posting(8/14/22, 3 days)
+  * Users will be able to post and view onto their own walls/profiles
+
+
+
 
 5. News Feed (8/21/22, 4 days)
   * Home page after logging in will now be the user's news feed
