@@ -29,6 +29,7 @@
 | `about_me`| text |   |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+  * `user_id` is a foreign key
   * indexed at `user_id`
   * `has_many posts`
   * `belongs_to user`
@@ -42,6 +43,7 @@
 | `content` | text| not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+  * `profile_id` is a foreign key
   * indexed at `profile_id`
   * `belongs_to profile`
   * `has_many likes`
@@ -55,6 +57,8 @@
 | `friend_id` | integer | not null, unique, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+  * `user_id` is a foreign key
+  * `friend_id` is a foreign key
   * indexed at `user_id`
   * indexed at `friend_id`
   * `belongs_to user`
@@ -68,7 +72,8 @@
 | `post_id` | integer | not null, indexed|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-
+  * `user_id` is a foreign key
+  * `post_id` is a foreign key
   * indexed at `user_id`
   * indexed at `post_id`
   * `belongs_to user`
@@ -83,7 +88,8 @@
 | `comment` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-
+  * `user_id` is a foreign key
+  * `post_id` is a foreign key
   * indexed at `user_id`
   * indexed at `post_id`
   * `belongs_to user`
