@@ -1,3 +1,7 @@
+## HTML
+* `GET /` StaticPagesController#root
+
+## API Endpoints
 ### `users`
   * `POST /api/users` create a user
   * `GET /api/users` get all users
