@@ -1,3 +1,5 @@
+Metabook is a clone of [Facebook](https://www.facebook.com/) and aims to reproduce the profile, wall/newsfeed, and friend functionality of Facebook.
+
 1. Hosting on Heorku (08/12/22)
 
 2. New account creation, login, and guest/demo login (08/13/22, 1 day) 
