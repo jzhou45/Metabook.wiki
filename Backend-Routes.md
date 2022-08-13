@@ -5,14 +5,13 @@
 ### `users`
   * `POST /api/users` create a user
   * `GET /api/users` get all users
+  * `GET /api/users/:id` get a user
+  * `PATCH /api/users/:id` edit a user
+  * `DELETE /api/users/:id` delete a user
 
 ### `sessions`
   * `POST /api/session` log in
   * `DELETE /api/session` log out
-
-### `profiles`
-  * `GET /api/profiles/:id` get a profile
-  * `PATCH /api/profiles/:id` edit a profile
 
 ### `posts`
   * `GET /api/posts/` get all posts
