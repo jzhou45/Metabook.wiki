@@ -40,14 +40,15 @@
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, unique, indexed |
-| `friend_id` | integer | not null, unique, indexed |
+| `user_id` | integer | not null, indexed |
+| `friend_id` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
   * `user_id` is a foreign key
   * `friend_id` is a foreign key
   * indexed at `user_id`
   * indexed at `friend_id`
+  * indexed on `[user_id, friend_id], unique: true`
   * `belongs_to user`
 
 ## `likes`
