@@ -10,42 +10,29 @@
 | `last_name` | string | not null |
 | `birthday` | date | not null |
 | `gender` | string | not null |
+| `about_me` | text |   |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
   * index on `email, unique: true`
   * index on `session_token, unique: true`
-  * `has_one profile`
   * `has_many friends`
-  * `has_many likes`
-
-## `profiles`
-
-| **column name** | **data type** | **details** |
-|---|---|---|
-| `id` | integer | not null, primary key |
-| `user_id` | integer | not null, unique, indexed|
-| `about_me`| text |   |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-  * `user_id` is a foreign key
-  * indexed at `user_id`
   * `has_many posts`
-  * `belongs_to user`
+  * `has_many likes`
 
 ## `posts`
 
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `profile_id` | integer | not null, indexed |
+| `user_id` | integer | not null, indexed |
 | `content` | text| not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-  * `profile_id` is a foreign key
-  * indexed at `profile_id`
-  * `belongs_to profile`
+  * `user_id` is a foreign key
+  * indexed at `user_id`
+  * `belongs_to user`
   * `has_many likes`
 
 ## `friends`
