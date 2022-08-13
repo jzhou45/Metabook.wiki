@@ -3,9 +3,9 @@
 
 ## API Endpoints
 ### `users`
-  * `POST /api/users` create a user
   * `GET /api/users` get all users
   * `GET /api/users/:id` get a user
+  * `POST /api/users` create a user
   * `PATCH /api/users/:id` edit a user
   * `DELETE /api/users/:id` delete a user
 
@@ -15,6 +15,7 @@
 
 ### `posts`
   * `GET /api/posts/` get all posts
+  * `GET /api/posts/:id` get a post
   * `POST /api/posts` create a post
   * `PATCH /api/posts/:id` edit a post
   * `DELETE /api/posts/:id` delete a post
