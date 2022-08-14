@@ -10,6 +10,8 @@ Metabook is a clone of [Facebook](https://www.facebook.com/) and aims to reprodu
 3. Profiles(8/15/22, 2 days)
     * Users will have a profile that contains their photos
     * Users will have a profile that contains their information
+    * Users will be able to update their profile
+    * Users will be able to delete their profile
 
 4. Friending (8/17/22, 3 days)
     * Users will be able to view other users' profiles
