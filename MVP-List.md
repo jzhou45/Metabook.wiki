@@ -8,7 +8,8 @@ Metabook is a clone of [Facebook](https://www.facebook.com/) and aims to reprodu
     * User will be shown login page if not logged in, and be redirected to temporary home page once logged in.
 
 3. Profiles(8/15/22, 2 days)
-    * Users will have a profile that contains their photos 
+    * Users will have a profile that contains their photos
+    * Users will have a profile that contains their information
 
 4. Friending (8/17/22, 3 days)
     * Users will be able to view other users' profiles
