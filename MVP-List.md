@@ -23,6 +23,7 @@ Metabook is a clone of [Facebook](https://www.facebook.com/) and aims to reprodu
     * Users will be able post and view friends' posts
     * Users will be able to comment on their own posts and friends' posts
     * Users will be able to update their previous comments and posts
+    * Users will be able to delete their comments and posts
 
 6. News Feed (8/23/22, 3 days)
     * Home page after logging in will now be the user's news feed
