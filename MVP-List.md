@@ -14,11 +14,13 @@ Metabook is a clone of [Facebook](https://www.facebook.com/) and aims to reprodu
 4. Friending (8/17/22, 3 days)
     * Users will be able to view other users' profiles
     * Users will be able to add other users as friends
+    * Users will be able to unfriend users they added as friends
 
 5. Comments/Posting(8/20/22, 3 days)
     * Users will be able to post and view onto their own walls/profiles
     * Users will be able post and view friends' posts
     * Users will be able to comment on their own posts and friends' posts
+    * Users will be able to update their previous comments and posts
 
 6. News Feed (8/23/22, 3 days)
     * Home page after logging in will now be the user's news feed
