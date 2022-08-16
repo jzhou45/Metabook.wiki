@@ -1,5 +1,5 @@
 Welcome to the Metabook wiki!
-* [Heroku Deployment]()
+* [Heroku Deployment](https://metabookclone.herokuapp.com/)
 
 # Metabook Design Documents
 
