@@ -1,3 +1,5 @@
+This is the shape of the Redux store. The API returns snake_case keys for most fields and camelCase for photo URLs, and the store keeps them as the API returns them.
+
 ```
 {
   entities: {
@@ -5,68 +7,54 @@
       1: {
         id: 1,
         email: "demouser@email.com",
-        firstName: "Demo",
-        lastName: "User",
-        aboutMe: "Could be blank",
-        birthday: 2000-01-01,
-        gender: "Other"
-      }
-    }
-    posts: {
-      1: {
-        id: 1,
-        userId: 1,
-        content: "This is my first post."
+        first_name: "Demo",
+        last_name: "User",
+        about_me: "I'm the demo user!",
+        profilePhoto: "<photo URL>",
+        coverPhoto: "<photo URL>"
       },
-      2: {
-        id: 2,
-        userId: 1,
-        content: "This is my second post."
+      users: {
+        // all users, keyed by id, from GET /api/users (used by search)
       }
-      3: {
-        id: 3,
-        userId: 2,
-        content: "This is not my post."
+    },
+    posts: {
+      posts: {
+        // all posts, keyed by id, from GET /api/posts
+        3: {
+          id: 3,
+          user_id: 2,
+          content: "This is not my post.",
+          photo: "<photo URL>",   // only if the post has a photo
+          comments: [ /* top-level comments on the post */ ],
+          likes: [ /* likes on the post */ ]
+        }
       }
-    }
-    friends: {
-      1: {   
-        id: 1,   
-        userId: 1,
-        friendId: 2
-      }
-      2: {
-        id: 2,
-        userId: 1,
-        friendId: 3
-      }
-    }
-    likes: {
-      1: {
-        id: 1,
-        userId: 1,
-        postId: 3
-      }
-    }
+    },
     comments: {
       1: {
         id: 1,
-        userId: 1,
-        postId: 3,
-        comment: "That is indeed not my post."
+        user_id: 1,
+        commentable_id: 3,
+        commentable_type: "Post",
+        comment: "That is indeed not my post.",
+        comments: [ /* replies */ ],
+        likes: [ /* likes on the comment */ ]
       }
     }
-  }
-  ui: {
-    loading: false,
-    modal: false
-  }
-  errors: {
-    signUpError: ["That email was already taken."],
-    logInError: ["Invalid combination of email and password."]
-  }
+  },
   session: {
-    currentUserId: 1
+    id: 1   // the logged-in user's id, or null
+  },
+  errors: {
+    session: ["The email you entered isn't connected to an account or the password you've entered is incorrect."]
+  },
+  ui: {
+    modal: {
+      type: "makePosts",   // "signup", "makePosts", "navbar", or null
+      props: {}
+    }
   }
 }
 ```
+
+Many components also fetch data directly and keep it in local React state instead of the store. For example, each comment loads its author and replies itself.
